@@ -1,0 +1,184 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vaishali | Java Full Stack Developer</title>
+<meta name="description" content="Vaishali's developer portfolio - Java, Spring Boot, Angular and AI.">
+<style>
+:root{--bg:#f8f7ff;--card:#fff;--text:#25233a;--muted:#737187;--accent:#7658e8;--border:#e9e5f2}
+body.dark{--bg:#151421;--card:#211f32;--text:#f6f3ff;--muted:#b8b3ca;--border:#39354c}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;background:var(--bg);color:var(--text);transition:.3s;line-height:1.6}
+header{position:sticky;top:0;z-index:10;background:var(--card);border-bottom:1px solid var(--border);padding:15px 7%;display:flex;justify-content:space-between;align-items:center}
+.logo{font-size:24px;font-weight:bold;color:var(--accent)}
+nav{display:flex;gap:20px;align-items:center}
+nav a{color:var(--text);text-decoration:none;font-size:14px}
+nav a:hover{color:var(--accent)}
+button,.btn{cursor:pointer;border:0;border-radius:8px;padding:11px 16px;font-weight:bold;text-decoration:none}
+.theme{background:var(--bg);color:var(--text)}
+.hero{max-width:1050px;margin:auto;padding:100px 7% 85px}
+.tagline{color:var(--accent);font-weight:bold;letter-spacing:2px;font-size:13px}
+h1{font-size:clamp(40px,7vw,70px);line-height:1.1;margin:20px 0}
+h1 span{color:var(--accent)}
+p{color:var(--muted)}
+.hero p{max-width:620px;font-size:18px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.primary{background:var(--accent);color:white}
+.secondary{background:var(--card);color:var(--text);border:1px solid var(--border)}
+section{max-width:1050px;margin:auto;padding:65px 7%}
+h2{font-size:30px;margin-bottom:8px}
+.subtitle{margin-bottom:25px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:17px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:13px;padding:22px}
+.card h3{margin-bottom:10px}
+.skills{display:flex;flex-wrap:wrap;gap:10px}
+.skills span{background:var(--card);border:1px solid var(--border);padding:9px 14px;border-radius:30px;font-size:13px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}
+.filters button{background:var(--card);color:var(--text);border:1px solid var(--border)}
+.filters button.active{background:var(--accent);color:white}
+.project{display:flex;flex-direction:column;gap:10px}
+.project .details{display:none;font-size:13px}
+.project.open .details{display:block}
+.project button{align-self:flex-start;background:none;color:var(--accent);padding:0}
+.timeline{border-left:3px solid var(--accent);padding:5px 0 20px 20px;margin:15px 0}
+footer{text-align:center;padding:30px;border-top:1px solid var(--border);color:var(--muted)}
+a{color:var(--accent)}
+@media(max-width:600px){header{padding:14px 5%;flex-wrap:wrap;gap:12px}nav{gap:11px;flex-wrap:wrap}nav a{font-size:12px}.hero{padding-top:65px}section{padding:45px 6%}}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">Vaishali.</div>
+<nav>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#experience">Experience</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+<button class="theme" id="theme">☾</button>
+</nav>
+</header>
+
+<main>
+<div class="hero">
+<div class="tagline">JAVA FULL STACK DEVELOPER</div>
+<h1>Hello, I'm <span>Vaishali.</span><br>Building web experiences.</h1>
+<p>I'm a software developer working with Java, Spring Boot and Angular. I enjoy building useful applications, solving problems and exploring AI-powered solutions.</p>
+<div class="actions">
+<a href="#projects" class="btn primary">Explore my projects ↗</a>
+<a href="#contact" class="btn secondary">Contact me</a>
+</div>
+</div>
+
+<section id="about">
+<div class="tagline">01 / ABOUT ME</div>
+<h2>Who am I?</h2>
+<p>I'm a Java Full Stack Developer with professional experience in frontend and backend development. I work with Angular and Java technologies and am strengthening my expertise in Spring Boot, SQL, backend engineering and application architecture. I enjoy learning new technologies and building practical solutions.</p>
+</section>
+
+<section id="skills">
+<div class="tagline">02 / MY TOOLKIT</div>
+<h2>Technical skills</h2>
+<p class="subtitle">Technologies I work with and continue to explore.</p>
+<div class="skills">
+<span>Java</span><span>Spring Boot</span><span>Angular</span>
+<span>TypeScript</span><span>JavaScript</span><span>RxJS</span>
+<span>REST APIs</span><span>SQL</span><span>MySQL</span>
+<span>MongoDB</span><span>Hibernate / JPA</span>
+<span>Git & GitHub</span><span>AI Integration (Learning)</span>
+</div>
+</section>
+
+<section id="experience">
+<div class="tagline">03 / EXPERIENCE</div>
+<h2>Professional journey</h2>
+<div class="timeline">
+<h3>Capgemini</h3>
+<p>Java Full Stack Developer · October 2026 – Present</p>
+<p>Building on my full-stack experience while growing my backend engineering skills.</p>
+</div>
+<div class="timeline">
+<h3>Tata Consultancy Services</h3>
+<p>Software Developer · Previous experience</p>
+<p>Worked with frontend development using Angular and backend technologies including Java and Spring Boot.</p>
+</div>
+<p>Update employment dates and responsibilities to match your actual work history before publishing.</p>
+</section>
+
+<section id="projects">
+<div class="tagline">04 / MY WORK</div>
+<h2>Featured projects</h2>
+<p class="subtitle">Explore my development work and current learning projects.</p>
+<div class="filters">
+<button class="active" data-filter="all">All</button>
+<button data-filter="fullstack">Full Stack</button>
+<button data-filter="ai">AI</button>
+<button data-filter="backend">Backend</button>
+</div>
+<div class="grid" id="projectGrid">
+<div class="card project" data-type="fullstack ai">
+<h3>TaskFlow AI</h3>
+<p>Planned project: AI-powered task management with intelligent task breakdown and productivity tracking.</p>
+<p>Angular · Spring Boot · PostgreSQL · AI</p>
+<button class="expand">View details +</button>
+<div class="details">Planned features: JWT authentication, natural-language task creation, AI suggestions, project boards and analytics.</div>
+</div>
+<div class="card project" data-type="backend">
+<h3>Spring Boot API Lab</h3>
+<p>Backend learning project focused on clean REST APIs and database operations.</p>
+<p>Java · Spring Boot · SQL</p>
+<button class="expand">View details +</button>
+<div class="details">Planned features: validation, exception handling, pagination, sorting and unit testing.</div>
+</div>
+<div class="card project" data-type="fullstack">
+<h3>Online Blood Donation Platform</h3>
+<p>Full-stack project developed with Angular and Spring Boot.</p>
+<p>Angular · Spring Boot · Database</p>
+<button class="expand">View details +</button>
+<div class="details">Add the actual features, screenshots, repository link and your contributions here.</div>
+</div>
+</div>
+</section>
+
+<section id="contact">
+<div class="tagline">05 / GET IN TOUCH</div>
+<h2>Let's connect!</h2>
+<p>I'm open to connecting with developers, discussing ideas and exploring opportunities.</p>
+<div class="actions">
+<a class="btn primary" href="mailto:YOUR_EMAIL@example.com">Send me an email</a>
+<a class="btn secondary" href="https://www.linkedin.com/" target="_blank">LinkedIn ↗</a>
+<a class="btn secondary" href="https://github.com/vaishaliyangal" target="_blank">GitHub ↗</a>
+</div>
+<p style="margin-top:20px">Replace the email placeholder and LinkedIn link with your real details.</p>
+</section>
+</main>
+<footer>Designed and built by Vaishali · 2026</footer>
+
+<script>
+const theme=document.getElementById('theme');
+theme.addEventListener('click',()=>{
+ document.body.classList.toggle('dark');
+ theme.textContent=document.body.classList.contains('dark')?'☀':'☾';
+});
+document.querySelectorAll('[data-filter]').forEach(button=>{
+ button.addEventListener('click',()=>{
+  document.querySelectorAll('[data-filter]').forEach(b=>b.classList.remove('active'));
+  button.classList.add('active');
+  document.querySelectorAll('.project').forEach(project=>{
+   project.style.display=button.dataset.filter==='all'||project.dataset.type.split(' ').includes(button.dataset.filter)?'flex':'none';
+  });
+ });
+});
+document.querySelectorAll('.expand').forEach(button=>{
+ button.addEventListener('click',()=>{
+  const project=button.closest('.project');
+  project.classList.toggle('open');
+  button.textContent=project.classList.contains('open')?'Hide details −':'View details +';
+ });
+});
+</script>
+</body>
+</html>
